@@ -36,7 +36,7 @@
     "name": "9 PM Night Out",
     "line": "9 PM",
     "variant": "Night Out",
-    "price": 100000,
+    "price": 103000,
     "image": "/images/9pm-night-out.jpg"
   },
   {
@@ -172,7 +172,7 @@
     "name": "Odyssey Mandarin Sky",
     "line": "Odyssey",
     "variant": "Mandarin Sky",
-    "price": 63000,
+    "price": 65000,
     "image": "/images/odyssey-mandarin-sky-m-edp-100ml.jpg"
   },
   {
@@ -204,7 +204,7 @@
     "name": "Odyssey Mega",
     "line": "Odyssey",
     "variant": "Mega",
-    "price": 58000,
+    "price": 62000,
     "image": "/images/mega.jpg"
   },
   {
@@ -228,7 +228,7 @@
     "name": "Amethyst",
     "line": "Amethyst",
     "variant": "Original",
-    "price": 55000,
+    "price": 57000,
     "image": "/images/amethyst-badee-al-oud-edp-100ml.jpg"
   },
   {
@@ -356,7 +356,7 @@
     "name": "Fakhar Rouse",
     "line": "Fakhar",
     "variant": "Rouse",
-    "price": 67000,
+    "price": 69000,
     "image": "/images/fakhar-f-edp-100ml.jpg"
   },
   {
@@ -388,7 +388,7 @@
     "name": "Sakeena",
     "line": "Sakeena",
     "variant": "Original",
-    "price": 54000,
+    "price": 56000,
     "image": "/images/sakeena-100ml.jpg"
   },
   {
