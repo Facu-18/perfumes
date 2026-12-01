@@ -244,7 +244,7 @@
     "name": "Sublime",
     "line": "Sublime",
     "variant": "Original",
-    "price": 56000,
+    "price": 60000,
     "image": "/images/sublime.jpg"
   },
   {
@@ -340,7 +340,7 @@
     "name": "La Vivacite",
     "line": "La",
     "variant": "Vivacite",
-    "price": 48000,
+    "price": 58000,
     "image": "/images/la-vivacite.jpeg"
   },
   {
@@ -540,7 +540,7 @@
     "name": "Yara Moi",
     "line": "Yara",
     "variant": "Moi",
-    "price": 54000,
+    "price": 6000,
     "image": "/images/yara-moi-edp-100ml.jpg"
   },
   {
@@ -708,7 +708,7 @@
     "name": "Delilah",
     "line": "Delilah",
     "variant": "Original",
-    "price": 65000,
+    "price": 69000,
     "image": "/images/delilah.webp"
   },
   {
