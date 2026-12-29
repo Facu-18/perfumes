@@ -16,7 +16,7 @@ const normalize = (value) =>
 
 const matchesSearch = (perfume, query) => {
   if (!query) return true;
-  const searchableText = normalize(`${perfume.name} ${perfume.line} ${perfume.variant}`);
+  const searchableText = normalize(`${perfume.name} ${perfume.line}`);
   return searchableText.includes(query);
 };
 
@@ -31,10 +31,10 @@ export default function Catalog({ initialPerfumes }) {
         <div className="hero__content">
           <p className="eyebrow">Perfumes importados</p>
           <h1>Catalogo actualizado</h1>
-          <p className="hero__text">Busca por nombre, linea o variante y consulta precios vigentes en pesos argentinos.</p>
+          <p className="hero__text">Busca por nombre o línea y consulta precios vigentes en pesos argentinos.</p>
         </div>
         <div className="hero__stats" aria-label="Resumen del catalogo">
-          <strong>{initialPerfumes.length}</strong>
+          <strong>{initialPerfumes.filter(item => item.available).length}</strong>
           <span>productos disponibles</span>
         </div>
       </header>
@@ -67,12 +67,11 @@ export default function Catalog({ initialPerfumes }) {
                 <span className="perfume-card__line">{perfume.line}</span>
                 <h2>{perfume.name}</h2>
                 <div className="perfume-card__meta">
-                  <span className="pill">{perfume.variant}</span>
                   <span className="pill">Importado</span>
                 </div>
                 <div className="perfume-card__footer">
                   <span className="price">{priceFormatter.format(perfume.price)}</span>
-                  <span className="status">Disponible</span>
+                  <span className="status">{perfume.available ? "Disponible" : "Agotado"}</span>
                 </div>
               </div>
             </article>

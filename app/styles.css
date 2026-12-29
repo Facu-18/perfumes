@@ -447,3 +447,67 @@ h1 {
     text-align: left;
   }
 }
+
+.admin-tools .admin-message {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+
+.product-editor {
+  width: min(94vw, 510px);
+  padding: 1.4rem;
+  background: var(--panel);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 1.4rem;
+  box-shadow: var(--shadow);
+}
+
+.product-editor::backdrop {
+  background: rgba(33, 23, 19, 0.55);
+}
+
+.product-editor form {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.product-editor h2 {
+  margin: 0;
+}
+
+.product-editor .search input {
+  min-height: 2.75rem;
+  background: white;
+}
+
+.product-editor footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.8rem;
+}
+
+.product-editor button[type="button"] {
+  background: transparent;
+  border: none;
+  color: var(--accent-strong);
+  font: inherit;
+  cursor: pointer;
+}
+
+.product-editor footer button:first-child:nth-last-child(3),
+.admin-shell [role="alert"] {
+  color: #992b20;
+  margin-right: auto;
+}
+
+@media (max-width: 720px) {
+  .admin-tools {
+    position: static;
+  }
+
+  .price-row .save-button {
+    grid-column: 1 / -1;
+  }
+}
